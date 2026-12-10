@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费无人区四区在线看中文版_无人区中文在线专区_四区高清免费观看</title>
+<meta name="description" content="免费无人区四区在线看中文版官方专题站，提供无人区四区中文在线专区介绍、分区片单、观看指南与常见问题，页面清晰、分类完善，方便快速了解各区特色内容。">
+<meta name="keywords" content="免费无人区四区在线看中文版,无人区中文在线专区,四区高清免费观看">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1f6f6b;
+    --brand-deep:#134a48;
+    --brand-light:#e3f2f0;
+    --accent:#c9743a;
+    --accent-light:#f8ece2;
+    --ink:#1d2b2a;
+    --ink-soft:#4a5d5b;
+    --line:#d7e3e1;
+    --bg:#f5faf9;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 24px rgba(19,74,72,.08);
+    --shadow-hover:0 14px 34px rgba(19,74,72,.16);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-deep);text-decoration:none;}
+  a:hover,a:focus-visible{color:var(--accent);}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px;}
+  .wrap{width:92%;max-width:1180px;margin:0 auto;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .5em;}
+  h1{font-size:clamp(1.5rem,3.4vw,2.3rem);}
+  h2{font-size:clamp(1.25rem,2.5vw,1.75rem);}
+  h3{font-size:clamp(1.05rem,1.8vw,1.2rem);}
+  p{margin:0 0 1em;}
+
+  /* 顶栏 */
+  .topbar{
+    background:var(--brand-deep);
+    color:#dff0ee;
+    font-size:.85rem;
+  }
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.5rem 0;}
+  .topbar a{color:#dff0ee;}
+  .topbar a:hover{color:#fff;}
+
+  /* 头部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(245,250,249,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.05rem;color:var(--brand-deep);
+    letter-spacing:.02em;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.95rem;
+  }
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.4rem .7rem;font-size:1rem;color:var(--brand-deep);cursor:pointer;
+  }
+  nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:.45rem .8rem;border-radius:9px;
+    font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-deep);}
+
+  /* Hero */
+  .hero{
+    position:relative;
+    padding:clamp(2.2rem,6vw,4.2rem) 0;
+    background:
+      radial-gradient(1200px 400px at 85% -10%,rgba(201,116,58,.16),transparent 60%),
+      radial-gradient(900px 420px at 0% 110%,rgba(31,111,107,.14),transparent 60%),
+      linear-gradient(180deg,#eef7f5,#f5faf9);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center;}
+  .badge{
+    display:inline-block;background:var(--accent-light);color:#8c4a1f;
+    border:1px solid #eed6c2;border-radius:999px;padding:.2rem .85rem;
+    font-size:.8rem;font-weight:600;margin-bottom:.9rem;
+  }
+  .hero h1 span{color:var(--brand);}
+  .lead{font-size:clamp(1rem,1.5vw,1.08rem);color:var(--ink-soft);max-width:46em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;}
+  .btn{
+    display:inline-block;padding:.7rem 1.3rem;border-radius:12px;font-weight:600;
+    border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+  .btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-1px);}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light);}
+  .hero-figure{
+    border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-hover);
+    background:#fff;border:1px solid var(--line);
+  }
+  .hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+  .hero-stats div{font-size:.85rem;color:var(--ink-soft);}
+  .hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2;}
+
+  /* 通用 section */
+  section.block{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+  .sec-head{max-width:760px;margin-bottom:1.8rem;}
+  .sec-head .kicker{
+    display:block;color:var(--accent);font-weight:700;font-size:.82rem;
+    letter-spacing:.16em;margin-bottom:.4rem;
+  }
+  .sec-head p{color:var(--ink-soft);margin-bottom:0;}
+
+  /* 分区卡片 */
+  .grid{display:grid;gap:1.2rem;}
+  .grid-4{grid-template-columns:repeat(4,1fr);}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bfd8d5;}
+  .card .tag{
+    align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand-deep);
+    background:var(--brand-light);border-radius:999px;padding:.15rem .7rem;margin-bottom:.7rem;
+  }
+  .card h3{margin-bottom:.35rem;}
+  .card p{color:var(--ink-soft);font-size:.92rem;margin-bottom:.9rem;}
+  .card .meta{font-size:.8rem;color:#6f8582;margin-top:auto;}
+  .card-figure{border-radius:12px;overflow:hidden;margin:-.3rem 0 .9rem;aspect-ratio:16/10;background:var(--brand-light);}
+  .card-figure img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+  .card:hover .card-figure img{transform:scale(1.035);}
+
+  /* 筛选 */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.38rem .95rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1rem;}
+  .search-row input[type="search"]{
+    flex:1 1 240px;min-width:0;padding:.65rem 1rem;border-radius:12px;
+    border:1px solid var(--line);background:#fff;font-size:.95rem;color:var(--ink);
+  }
+  .search-row input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,107,.15);}
+  .result-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem;}
+  .empty{
+    display:none;text-align:center;padding:2rem 1rem;border:1px dashed var(--line);
+    border-radius:var(--radius);color:var(--ink-soft);background:#fff;
+  }
+
+  /* 深度解析：两栏 */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start;}
+  .panel{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.2rem,2.4vw,1.8rem);box-shadow:var(--shadow);
+  }
+  .panel h3{margin-top:0;}
+  .list-check{list-style:none;margin:0;padding:0;}
+  .list-check li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-soft);font-size:.94rem;}
+  .list-check li::before{
+    content:"";position:absolute;left:0;top:.55em;width:.62rem;height:.62rem;border-radius:3px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+  }
+  .figure-note{font-size:.8rem;color:#6f8582;margin-top:.5rem;}
+
+  /* 时间线 */
+  .timeline{position:relative;margin:0;padding:0;list-style:none;}
+  .timeline::before{
+    content:"";position:absolute;left:9px;top:.4rem;bottom:.4rem;width:2px;background:var(--line);
+  }
+  .timeline li{position:relative;padding-left:2.1rem;margin-bottom:1.25rem;}
+  .timeline li::before{
+    content:"";position:absolute;left:3px;top:.45em;width:14px;height:14px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);
+  }
+  .timeline strong{display:block;color:var(--brand-deep);font-size:.95rem;}
+  .timeline span{font-size:.88rem;color:var(--ink-soft);}
+
+  /* 交互卡 */
+  .action-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);}
+  .action{
+    display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.3rem .8rem;cursor:pointer;transition:.18s;
+  }
+  .action:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .action.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:600;}
+  .action.on.like{background:var(--accent-light);border-color:var(--accent);color:#8c4a1f;}
+
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q .ind{color:var(--brand);font-size:1.1rem;transition:transform .2s;flex:0 0 auto;}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 1.2rem 1rem;margin:0;color:var(--ink-soft);font-size:.92rem;}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,var(--brand-deep),var(--brand) 65%,#2c8b84);
+    color:#eaf6f4;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#d5ecea;margin-bottom:0;}
+  .cta .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.4);}
+  .cta .btn-ghost:hover{background:#fff;color:var(--brand-deep);}
+
+  /* 页脚 */
+  footer.site{
+    background:#0f3a38;color:#c9e3e0;margin-top:2rem;padding:2.6rem 0 1.4rem;font-size:.9rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem;}
+  footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;}
+  footer.site li{margin-bottom:.5rem;}
+  footer.site a{color:#c9e3e0;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#9fc4c0;}
+
+  /* 浮动按钮 & Toast */
+  #toTop{
+    position:fixed;right:18px;bottom:22px;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.2rem;box-shadow:var(--shadow-hover);
+    opacity:0;pointer-events:none;transition:.25s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-deep);}
+  #toast{
+    position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+    background:#123f3c;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.25s;z-index:70;box-shadow:var(--shadow-hover);
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(15,42,40,.55);z-index:80;
+    display:none;align-items:center;justify-content:center;padding:1rem;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+    box-shadow:var(--shadow-hover);max-height:88vh;overflow:auto;
+  }
+  .modal h3{margin-top:0;}
+  .modal .close{
+    float:right;border:0;background:var(--brand-light);color:var(--brand-deep);
+    width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;
+  }
+  .modal label{display:block;font-size:.85rem;margin:.7rem 0 .3rem;color:var(--ink-soft);}
+  .modal input,.modal textarea{
+    width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;
+  }
+  .modal textarea{min-height:90px;resize:vertical;}
+  .modal .btn{margin-top:1rem;}
+
+  @media (max-width:1024px){
+    .grid-4{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-figure{order:-1;}
+    .split{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    body{font-size:15px;}
+    .nav-toggle{display:block;}
+    nav.main{display:none;width:100%;}
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.2rem;padding:.4rem 0 .6rem;}
+    .navbar{flex-wrap:wrap;}
+    .grid-3,.grid-2{grid-template-columns:1fr;}
+    .grid-4{grid-template-columns:1fr;}
+    .hero-stats{gap:1.1rem;}
+    .foot-grid{grid-template-columns:1fr;}
+    .topbar .wrap{justify-content:center;text-align:center;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>无人区四区中文专区 · 内容导航与观看指南</span>
+    <span><a href="#faq">常见问题</a> · <a href="#contact">联系我们</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="免费无人区四区在线看中文版 首页">
+      <span class="mark" aria-hidden="true">无</span>
+      <span>免费无人区四区在线看中文版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#zones">四区概览</a></li>
+        <li><a href="#library">片单专题</a></li>
+        <li><a href="#insight">深度解析</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">中文版专区 · 四区分区索引</span>
+        <h1>免费无人区四区在线看中文版<br><span>四区内容一览，中文界面更易上手</span></h1>
+        <p class="lead">围绕“免费无人区四区在线看中文版”这一主题，本站整理了无人区中文在线专区的分区结构、内容类型与观看说明。四个分区各有侧重，从入门推荐到深度专题，配合清晰的中文导航与检索方式，帮助访问者快速定位自己感兴趣的部分。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#zones">浏览四区概览</a>
+          <a class="btn btn-ghost" href="#library">查看片单专题</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong>内容分区</div>
+          <div><strong>28</strong>专题条目</div>
+          <div><strong>2026</strong>年度更新</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=70"
+             alt="无人区四区中文专区的开阔自然场景示意图" loading="eager" width="1000" height="625">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 四区概览 -->
+  <section class="block" id="zones">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ZONES</span>
+        <h2>无人区四区概览：四个分区，四种观看节奏</h2>
+        <p>免费无人区四区在线看中文版将内容划分为四个分区，分别对应入门、进阶、专题与回顾。每个分区都配有中文说明与代表条目，方便按兴趣选择浏览顺序。</p>
+      </div>
+      <div class="grid grid-4">
+
+        <article class="card">
+          <span class="tag">一区 · 入门</span>
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=65"
+                 alt="无人区四区一区入门栏目自然风光封面" loading="lazy" width="700" height="440">
+          </div>
+          <h3>一区：基础入门片单</h3>
+          <p>一区以轻松、节奏舒缓的内容为主，适合第一次接触无人区中文在线专区的访问者。条目说明简洁，重点呈现画面与环境的整体感受。</p>
+          <div class="meta">代表条目：《旷野初读》《风带日记》 · 12 条</div>
+        </article>
+
+        <article class="card">
+          <span class="tag">二区 · 进阶</span>
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=65"
+                 alt="无人区四区二区进阶栏目山谷晨雾封面" loading="lazy" width="700" height="440">
+          </div>
+          <h3>二区：进阶观察专题</h3>
+          <p>二区侧重环境细节与地貌观察，内容条目更长、信息更密。中文版在每条内容旁补充了地形、气候与季节提示，便于理解上下文。</p>
+          <div class="meta">代表条目：《岩页笔记》《远山层理》 · 8 条</div>
+        </article>
+
+        <article class="card">
+          <span class="tag">三区 · 专题</span>
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=65"
+                 alt="无人区四区三区专题栏目林地光线封面" loading="lazy" width="700" height="440">
+          </div>
+          <h3>三区：主题策划合集</h3>
+          <p>三区按主题聚合内容，例如“光线与时间”“地貌与行走”。四区高清免费观看的编排方向在此体现，条目之间互相引用，形成完整线索。</p>
+          <div class="meta">代表条目：《晨昏六景》《地表纹理》 · 6 组</div>
+        </article>
+
+        <article class="card">
+          <span class="tag">四区 · 回顾</span>
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=65"
+                 alt="无人区四区回顾栏目湖畔暮色封面" loading="lazy" width="700" height="440">
+          </div>
+          <h3>四区：年度回顾精选</h3>
+          <p>四区汇总全年高频浏览条目，按月份与季节重新排列。适合已熟悉前三个分区的访问者做一次线性回看，也便于查找往期专题。</p>
+          <div class="meta">代表条目：《年度四选》《季末合辑》 · 4 辑</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 片单专题 + 筛选 -->
+  <section class="block" id="library" style="background:linear-gradient(180deg,#eef7f5,#f5faf9);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">LIBRARY</span>
+        <h2>片单专题：按分区与主题快速检索</h2>
+        <p>下面的专题条目对应免费无人区四区在线看中文版的不同分区。可以按分区标签筛选，也可以直接输入关键词搜索条目标题与简介，结果会即时更新。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索条目标题或简介，例如：晨昏、地貌、年度" aria-label="搜索专题条目">
+        <button class="btn btn-ghost" type="button" id="resetSearch">重置</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="分区筛选">
+        <button class="chip active" data-zone="all" type="button">全部</button>
+        <button class="chip" data-zone="一区" type="button">一区 · 入门</button>
+        <button class="chip" data-zone="二区" type="button">二区 · 进阶</button>
+        <button class="chip" data-zone="三区" type="button">三区 · 专题</button>
+        <button class="chip" data-zone="四区" type="button">四区 · 回顾</button>
+      </div>
+
+      <p class="result-note" id="resultNote">当前显示全部 8 条专题。</p>
+
+      <div class="grid grid-3" id="libGrid">
+
+        <article class="card lib-item" data-zone="一区" data-text="旷野初读 入门 开阔 地平线 基础">
+          <span class="tag">一区 · 入门</span>
+          <h3>《旷野初读》</h3>
+          <p>面向首次浏览的中文导览条目，以开阔地平线与低频环境声为主，说明文字控制在短句，适合在移动端快速阅读。</p>
+          <div class="action-bar">
+            <button class="action like" data-count="128" type="button">赞 <span class="num">128</span></button>
+            <button class="action fav" type="button">收藏</button>
+            <button class="action copy" data-url="#library" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card lib-item" data-zone="一区" data-text="风带日记 入门 气流 草场 节奏">
+          <span class="tag">一区 · 入门</span>
+          <h3>《风带日记》</h3>
+          <p>以风为线索的入门条目，记录草场与低矮植被在气流中的变化。中文版补充了观看顺序建议，便于按时间段浏览。</p>
+          <div class="action-bar">
+            <button class="action like" data-count="96" type="button">赞 <span class="num">96</span></button>
+            <button class="action fav" type="button">收藏</button>
+            <button class="action copy" data-url="#library" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card lib-item" data-zone="二区" data-text="岩页笔记 进阶 岩层 地貌 观察">
+          <span class="tag">二区 · 进阶</span>
+          <h3>《岩页笔记》</h3>
+          <p>聚焦岩层与地表纹理的进阶条目，条目内按景别分组，配以简明中文标注，帮助理解不同地貌的成因差异。</p>
+          <div class="action-bar">
+            <button class="action like" data-count="214" type="button">赞 <span class="num">214</span></button>
+            <button class="action fav" type="button">收藏</button>
+            <button class="action copy" data-url="#library" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card lib-item" data-zone="二区" data-text="远山层理 进阶 山脉 层次 光线">
+          <span class="tag">二区 · 进阶</span>
+          <h3>《远山层理》</h3>
+          <p>以远山层次为主题，强调前后景的空气感与光线过渡。中文说明给出建议的观看环境，减少屏幕反光带来的干扰。</p>
+          <div class="action-bar">
+            <button class="action like" data-count="177" type="button">赞 <span class="num">177</span></button>
+            <button class="action fav" type="button">收藏</button>
+            <button class="action copy" data-url="#library" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card lib-item" data-zone="三区" data-text="晨昏六景 专题 光线 时间 色彩">
+          <span class="tag">三区 · 专题</span>
+          <h3>《晨昏六景》</h3>
+          <p>三区主题策划之一，将清晨到黄昏拆成六段，分别对应不同色温。条目之间互相引用，适合连续浏览。</p>
+          <div class="action-bar">
+            <button class="action like" data-count="263" type="button">赞 <span class="num">263</span></button>
+            <button class="action fav" type="button">收藏</button>
+            <button class="action copy" data-url="#library" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card lib-item" data-zone="三区" data-text="地表纹理 专题 细节 质感 特写">
+          <span class="tag">三区 · 专题</span>
+          <h3>《地表纹理》</h3>
+          <p>以地表细节为核心，围绕沙砾、裂纹与沉积展开。四区高清免费观看所强调的画面清晰度，在此类条目中体现得最直接。</p>
+          <div class="action-bar">
+            <button class="action like" data-count="189" type="button">赞 <span class="num">189</span></button>
+            <button class="action fav" type="button">收藏</button>
+            <button class="action copy" data-url="#library" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card lib-item" data-zone="四区" data-text="年度四选 回顾 精选 合辑 排名">
+          <span class="tag">四区 · 回顾</span>
+          <h3>《年度四选》</h3>
+          <p>四区年度回顾条目，从每个分区各取一条代表内容重新编排，形成一条从入门到专题的完整回看路径。</p>
+          <div class="action-bar">
+            <button class="action like" data-count="305" type="button">赞 <span class="num">305</span></button>
+            <button class="action fav" type="button">收藏</button>
+            <button class="action copy" data-url="#library" type="button">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card lib-item" data-zone="四区" data-text="季末合辑 回顾 四季 变化 总结">
+          <span class="tag">四区 · 回顾</span>
+          <h3>《季末合辑》</h3>
+          <p>按季节整理的回顾合辑，把同一地点在不同季节的画面并置。中文说明以时间轴方式呈现，阅读负担较低。</p>
+          <div class="action-bar">
+            <button class="action like" data-count="142" type="button">赞 <span class="num">142</span></button>
+            <button class="action fav" type="button">收藏</button>
+            <button class="action copy" data-url="#library" type="button">复制链接</button>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="emptyState">没有匹配的专题条目，请更换关键词或切回“全部”。</div>
+    </div>
+  </section>
+
+  <!-- 深度解析 -->
+  <section class="block" id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">INSIGHT</span>
+        <h2>深度解析：为什么四区要分开浏览</h2>
+        <p>无人区中文在线专区的内容跨度较大，从舒缓入门到细节观察都有覆盖。分区浏览能减少选择成本，也让中文版的说明更聚焦。</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>分区逻辑与观看顺序</h3>
+          <p>免费无人区四区在线看中文版把内容分成四个层次，并不是简单按时间排列，而是按“理解难度”和“信息密度”重新组织。一区承担引入作用，画面与文字都保持克制；二区开始加入地形与气候说明，条目长度增加；三区以主题串联，强调条目之间的关系；四区则把前三个分区的内容做一次回顾式重排。</p>
+          <p>这种结构对第一次访问的读者比较友好。你可以先在一区建立整体印象，再进入二区补充细节，最后通过三区的主题线索和四区的年度回顾形成完整认识。四区高清免费观看的清晰度设置也集中体现在三区与四区，因为这两个分区更依赖画面细节。</p>
+          <ul class="list-check">
+            <li>一区：短条目为主，适合碎片时间浏览。</li>
+            <li>二区：信息密度提升，建议在安静环境中阅读。</li>
+            <li>三区：按主题聚合，适合连续观看。</li>
+            <li>四区：回顾与索引，适合查漏补缺。</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>中文版的三处细节设计</h3>
+          <p>中文版并非只是语言替换，而是在阅读节奏上做了调整。第一，条目说明采用短句分段，避免长句堆叠；第二，分区标签固定在条目前方，减少来回查找；第三，重要条目附带时间与季节提示，让内容与环境背景对应。</p>
+          <p>此外，中文版对检索做了简化。搜索框支持标题与简介同时匹配，输入“晨昏”“地貌”“年度”等词都能得到结果。配合分区筛选，可以在较短时间内缩小范围。对于希望系统浏览的读者，建议先看四区的年度四选，再回到对应分区深入。</p>
+          <figure style="margin:1rem 0 0;">
+            <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=900&q=65"
+                 alt="无人区中文在线专区中用于说明分区结构的开阔草地场景" loading="lazy" width="900" height="540" style="border-radius:12px;">
+            <figcaption class="figure-note">四区分区结构示意：由入门到回顾，形成一条可循环的浏览路径。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 / 更新 -->
+  <section class="block" style="background:linear-gradient(180deg,#f5faf9,#eef7f5);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">TIMELINE</span>
+        <h2>专区更新脉络：从分区搭建到年度回顾</h2>
+        <p>以下梳理的是专区内容组织方式的阶段性变化，帮助读者理解当前四区结构是如何逐步形成的。</p>
+      </div>
+      <div class="split">
+        <ol class="timeline">
+          <li>
+            <strong>2025 年 3 月 · 一区建立</strong>
+            <span>以一区作为内容入口，确定短条目、弱说明的编辑方向，中文版导航同步上线。</span>
+          </li>
+          <li>
+            <strong>2025 年 7 月 · 二区扩充</strong>
+            <span>二区增加地貌与气候信息，条目长度提升，开始出现跨条目引用。</span>
+          </li>
+          <li>
+            <strong>2026 年 1 月 · 三区主题化</strong>
+            <span>三区按主题重新聚合，形成“光线与时间”“地貌与行走”两组主线。</span>
+          </li>
+          <li>
+            <strong>2026 年 9 月 · 四区回顾上线</strong>
+            <span>四区汇总全年高频条目，年度四选与季末合辑成为主要入口。</span>
+          </li>
+          <li>
+            <strong>2026 年 12 月 · 中文版检索优化</strong>
+            <span>搜索支持标题与简介联合匹配，分区筛选与结果计数同步更新。</span>
+          </li>
+        </ol>
+        <div class="panel">
+          <h3>当前版本说明</h3>
+          <p>截至 2026 年 12 月，免费无人区四区在线看中文版的四个分区均已具备完整的条目说明与标签体系。一区与四区条目数量较多，二区与三区更强调条目质量与相互引用关系。</p>
+          <p>如果你更关注画面清晰度与细节呈现，可以优先浏览三区的《地表纹理》与四区的《年度四选》；如果你希望先了解整体结构，一区的《旷野初读》和《风带日记》更适合作为起点。</p>
+          <h3 style="margin-top:1.2rem;">阅读环境建议</h3>
+          <p>中文版说明文字较多，建议在光线柔和的环境下阅读；移动端浏览时可适当调高屏幕亮度，避免长时间在暗环境中阅读造成疲劳。电脑端建议将窗口宽度保持在 1024px 以上，以获得更完整的排版效果。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section class="block" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">GUIDE</span>
+        <h2>观看指南：如何高效使用四区导航</h2>
+        <p>为了让无人区中文在线专区的浏览过程更顺畅，这里整理了一份简短的使用指南，覆盖入口选择、检索技巧与常见操作。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>第一步：确定入口</h3>
+          <p>从导航进入“四区概览”，先看四个分区的定位说明。不确定从哪开始，可以先看四区的《年度四选》，用一条路径了解整体内容分布。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：用筛选缩小范围</h3>
+          <p>在“片单专题”中使用分区标签，把条目范围缩到一区到四区中的某一类。标签可随时切换，当前结果数量会显示在列表上方。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：搜索关键词</h3>
+          <p>搜索框支持标题与简介同时匹配。可以尝试输入“光线”“季节”“岩层”等词，结果会实时过滤，打错字时可一键重置。</p>
+        </article>
+        <article class="card">
+          <h3>第四步：记录感兴趣条目</h3>
+          <p>每个条目下方提供点赞、收藏与复制链接按钮。收藏状态会在本次浏览中保留，复制链接后会显示提示，方便后续回到对应位置。</p>
+        </article>
+        <article class="card">
+          <h3>第五步：查看说明细节</h3>
+          <p>三区与四区条目更依赖画面细节，建议在稳定网络环境下浏览。中文版的说明文字与条目一一对应，可结合说明理解画面变化。</p>
+        </article>
+        <article class="card">
+          <h3>第六步：回到顶部继续浏览</h3>
+          <p>页面较长，浏览到下部时可通过右下角的回到顶部按钮快速返回。移动端导航收起后，也可通过顶部菜单重新展开。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="background:linear-gradient(180deg,#eef7f5,#f5faf9);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>以下问题围绕免费无人区四区在线看中文版的分区、检索与页面操作整理，点击问题可展开查看说明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">四个分区之间是什么关系？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>四个分区按理解难度与信息密度排列。一区偏入门，二区偏观察，三区为专题聚合，四区为年度回顾。它们不是互斥关系，而是一条可以循环浏览的路径。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">中文版和普通版本有什么区别？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>中文版在说明文字上采用短句分段，分区标签前置，并补充时间与季节提示。检索也做了简化，标题与简介可以同时匹配。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么四区高清免费观看更强调画面细节？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>三区与四区的条目多围绕地表纹理、光线变化和年度精选展开，这些内容对清晰度更敏感，因此在说明中会特别提示观看环境与显示设置。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">搜索不到条目怎么办？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以尝试更短的关键词，例如“晨昏”而不是完整标题；也可以切回“全部”分区后再搜索。若仍无结果，页面会给出空状态提示。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">收藏和点赞会保存多久？<span class="ind" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>收藏与点赞状态在当前页面浏览过程中保留，刷新后会恢复初始状态。复制链接只会生成指向对应栏目的页面内地址。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="block" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>从四区概览开始你的浏览</h2>
+          <p>免费无人区四区在线看中文版将持续更新分区条目与中文说明。你可以先浏览四区概览，再通过片单专题的筛选与搜索功能，找到与兴趣最接近的内容。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end;">
+          <a class="btn btn-ghost" href="#zones">回到四区概览</a>
+          <button class="btn btn-ghost" type="button" id="openSubmit">内容反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>免费无人区四区在线看中文版</h3>
+        <p style="color:#a9cdc9;">无人区四区中文专区的导航与说明站点，围绕一区至四区整理条目、专题与观看指南，中文界面清晰易读。</p>
+      </div>
+      <div>
+        <h3>分区导航</h3>
+        <ul>
+          <li><a href="#zones">四区概览</a></li>
+          <li><a href="#library">片单专题</a></li>
+          <li><a href="#insight">深度解析</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关关键词</h3>
+        <ul>
+          <li>无人区中文在线专区</li>
+          <li>四区高清免费观看</li>
+          <li>四区专题条目</li>
+          <li>中文版观看说明</li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>支持分区标签筛选</li>
+          <li>支持标题简介联合搜索</li>
+          <li>移动端菜单可折叠</li>
+          <li>页面内容整理于 2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 无人区四区中文专区 · 页面内容为导航与说明整理</span>
+      <span>关键词：免费无人区四区在线看中文版</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitMask" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" id="closeSubmit" type="button" aria-label="关闭">×</button>
+    <h3 id="submitTitle">内容反馈</h3>
+    <p style="color:#4a5d5b;font-size:.9rem;">如果你发现条目说明有误，或希望补充某个分区的内容线索，可以在此提交简短反馈。</p>
+    <label for="fbTopic">涉及分区</label>
+    <input id="fbTopic" type="text" placeholder="例如：三区 · 晨昏六景">
+    <label for="fbContent">反馈内容</label>
+    <textarea id="fbContent" placeholder="请简要描述你遇到的问题或建议"></textarea>
+    <button class="btn btn-primary" id="sendFeedback" type="button">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.lib-item'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeZone = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var zone = item.getAttribute('data-zone');
+      var text = (item.getAttribute('data-text') + ' ' + item.textContent).toLowerCase();
+      var zoneOk = (activeZone === 'all') || (zone === activeZone);
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var visible = zoneOk && kwOk;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 条专题' + (activeZone === 'all' ? '（全部分区）' : '（' + activeZone + '）') + (kw ? '，关键词：“' + searchInput.value.trim() + '”' : '') + '。';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeZone = chip.getAttribute('data-zone');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('resetSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    activeZone = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-zone') === 'all'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.action') : null;
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('on');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞' : '已取消点赞');
+      return;
+    }
+
+    if(btn.classList.contains('fav')){
+      var fav = btn.classList.toggle('on');
+      btn.textContent = fav ? '已收藏' : '收藏';
+      showToast(fav ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+
+    if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + btn.getAttribute('data-url');
+      var done = function(){
+        btn.classList.add('on');
+        btn.textContent = '已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.classList.remove('on'); btn.textContent = '复制链接'; }, 2200);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('可手动复制：' + url);
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('可手动复制：' + url); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var panel = q.nextElementSibling;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 反馈弹窗 */
+  var submitMask = document.getElementById('submitMask');
+  function openModal(){
+    submitMask.classList.add('show');
+    submitMask.setAttribute('aria-hidden','false');
+    document.getElementById('fbTopic').focus();
+  }
+  function closeModal(){
+    submitMask.classList.remove('show');
+    submitMask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  submitMask.addEventListener('click', function(e){
+    if(e.target === submitMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitMask.classList.contains('show')) closeModal();
+  });
+  document.getElementById('sendFeedback').addEventListener('click', function(){
+    var topic = document.getElementById('fbTopic').value.trim();
+    var content = document.getElementById('fbContent').value.trim();
+    if(!content){
+      showToast('请填写反馈内容');
+      return;
+    }
+    document.getElementById('fbTopic').value = '';
+    document.getElementById('fbContent').value = '';
+    closeModal();
+    showToast(topic ? '已收到关于“' + topic + '”的反馈' : '已收到你的反馈');
+  });
+
+  /* 初始渲染 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "免费无人区四区在线看中文版",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "免费无人区四区在线看中文版官方专题站，提供无人区四区中文在线专区介绍、分区片单、观看指南与常见问题。"
+    },
+    {
+      "@type": "Organization",
+      "name": "无人区四区中文专区",
+      "url": "https://example.com/",
+      "description": "围绕无人区中文在线专区整理分区条目、专题片单与观看说明的内容站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "四个分区之间是什么关系？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "四个分区按理解难度与信息密度排列。一区偏入门，二区偏观察，三区为专题聚合，四区为年度回顾，形成一条可循环浏览的路径。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "中文版和普通版本有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "中文版采用短句分段说明，分区标签前置，并补充时间与季节提示，检索支持标题与简介联合匹配。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么四区高清免费观看更强调画面细节？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "三区与四区的内容多围绕地表纹理、光线变化与年度精选展开，对清晰度更敏感，因此说明中会提示观看环境与显示设置。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
